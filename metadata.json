@@ -1,0 +1,5 @@
+{
+  "name": "PromptFlux",
+  "description": "An AI-powered tool that analyzes images and reverse-engineers them into detailed, structured JSON prompt parameters for generative AI models.",
+  "requestFramePermissions": []
+}
